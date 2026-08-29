@@ -58,3 +58,4 @@ Feel free to reach out to us!
 - 🎓 LinkedIn: [pytopia](https://www.linkedin.com/in/pytopia)
 - 🐦 Twitter: [pytopia_ai](https://twitter.com/pytopia_ai)
 - 📧 Email: [pytopia.ai@gmail.com](mailto:pytopia.ai@gmail.com)
+- yahoo: alirezachepesari@yahoo.ax
